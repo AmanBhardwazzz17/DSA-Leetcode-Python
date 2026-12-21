@@ -14,7 +14,7 @@ class Solution:
         if not head or not head.next:
             return head    
         temp = head
-        head = head.next  # नया head अब दूसरा नोड होगा
+        head = head.next 
         prev = None
         while None != temp and None != temp.next:
             nxt = temp.next
